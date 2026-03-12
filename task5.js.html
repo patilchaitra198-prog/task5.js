@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Employee Salary Analysis</title>
+</head>
+<body>
+
+<h2>Employee Salary Analysis - Check Console</h2>
+
+<script>
+
+// Employee data
+let employees = [
+ {name:"Ravi", salary:25000},
+ {name:"Meena", salary:60000},
+ {name:"Arun", salary:45000},
+ {name:"Priya", salary:80000},
+ {name:"John", salary:30000}
+];
+
+// Employees with salary > 40000
+let highSalary = employees.filter(function(emp){
+    return emp.salary > 40000;
+});
+console.log("Employees salary > 40000:", highSalary);
+
+// First employee salary > 70000
+let firstHigh = employees.find(function(emp){
+    return emp.salary > 70000;
+});
+console.log("First employee salary > 70000:", firstHigh);
+
+// Total salary
+let totalSalary = employees.reduce(function(sum, emp){
+    return sum + emp.salary;
+},0);
+console.log("Total salary:", totalSalary);
+
+// Any employee salary < 20000
+let below20k = employees.some(function(emp){
+    return emp.salary < 20000;
+});
+console.log("Any salary below 20000:", below20k);
+
+// All employees salary > 20000
+let allAbove20k = employees.every(function(emp){
+    return emp.salary > 20000;
+});
+console.log("All salaries above 20000:", allAbove20k);
+let products = ["laptop","mobile","tablet","smartwatch","mobile"]
+
+// Check if tablet exists
+console.log(products.includes("tablet"))
+
+// First index of mobile
+console.log(products.indexOf("mobile"))
+
+// Last index of mobile
+console.log(products.lastIndexOf("mobile"))
+
+// Check if camera exists
+console.log(products.includes("camera"))
+let username = "   naveenkumar   "
+
+// Remove spaces
+let trimmed = username.trim()
+console.log(trimmed)
+
+// Uppercase
+console.log(trimmed.toUpperCase())
+
+// Lowercase
+console.log(trimmed.toLowerCase())
+
+// First 6 characters
+console.log(trimmed.slice(0,6))
+let games = ["cricket","football","hockey","tennis"]
+
+// Print using forEach
+games.forEach(game => console.log(game))
+
+// Create new array using map
+let newGames = games.map(game => "Game : " + game)
+console.log(newGames)
+let marks = [45, 90, 23, 67, 88, 12];
+
+// Ascending order
+let asc = marks.slice().sort((a, b) => a - b);
+console.log("Ascending Order:", asc);
+
+// Descending order
+let desc = marks.slice().sort((a, b) => b - a);
+console.log("Descending Order:", desc);
+
+// Reverse array
+let rev = marks.slice().reverse();
+console.log("Reversed Array:", rev);
+let salaries = [10000,20000,30000,40000]
+
+// Total salary
+let total = salaries.reduce((sum,sal)=> sum + sal,0)
+console.log(total)
+
+// Average salary
+let avg = total / salaries.length
+console.log(avg)
+// URL Processor
+
+let url = "www-stackly-com";
+
+// Convert string to array
+let result = url.split("-");
+
+// Print full array
+console.log("Array:", result);
+
+// Print each value clearly
+console.log("First:", result[0]);
+console.log("Second:", result[1]);
+console.log("Third:", result[2]);
+let role = "python developer"
+
+// Replace python → javascript
+console.log(role.replace("python","javascript"))
+
+// Starts with python
+console.log(role.startsWith("python"))
+
+// Ends with developer
+console.log(role.endsWith("developer"))
+let data = [1,2,[3,4,[5,6]]]
+
+// Flatten array
+console.log(data.flat(2))
+let sports = ["cricket","football","tennis","hockey","golf"]
+
+// football and tennis
+console.log(sports.slice(1,3))
+
+// first 3 sports
+console.log(sports.slice(0,3))
+</script>
+
+</body>
+</html>
